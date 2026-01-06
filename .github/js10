@@ -1,0 +1,86 @@
+Sistemas anti-fraude comuns só validam se o documento “parece correto”, mas não entendem comportamento, contexto e intenção.
+Exemplos reais:
+Documento verdadeiro usado de forma fraudulenta
+Alterações pequenas que passam despercebidas
+Fraudes que combinam texto + imagem + padrão de usoDIFERENCIAIS (o que NÃO é comum nessa área)
+1️⃣ Análise comportamental do documento
+Além de ler o documento, o sistema analisa:
+Frequência de palavras suspeitas
+Linguagem evasiva ou exageradamente formal
+Padrões comuns em golpes
+Exemplo:
+Contratos falsos costumam usar termos genéricos demais.
+🔥 Pouquíssimos projetos fazem isso.
+2️⃣ Detecção de micro-alterações invisíveis
+Usando Azure Vision:
+Mudança mínima de fonte
+Alinhamento estranho
+Espaçamentos irregulares
+Assinaturas digitalmente “perfeitas demais”
+👉 Isso pega fraude que OCR simples NÃO pega.
+3️⃣ Análise de coerência lógica 🧩
+O sistema cruza informações:
+Exemplo:
+Data de nascimento × idade declarada
+CPF × formato do nome
+Cidade × código postal
+Se algo não bate:
+⚠️ Inconsistência lógica detectada
+4️⃣ Comparação com perfil de fraude conhecido
+O sistema cria um “DNA do documento”:
+Estrutura
+Linguagem
+Formatação
+E compara com padrões de fraudes anteriores.
+👉 Isso é machine learning real, não regra fixa.
+5️⃣ Score de risco explicável (XAI)
+Em vez de só dizer “fraude”:
+📊 Risco: 82%
+Motivos:
+Assinatura incompatível
+Linguagem genérica excessiva
+Inconsistência de datas
+🔥 Isso impressiona recrutador.
+6️⃣ Simulação de ataque fraudulento 🧪
+Modo único:
+O sistema mostra como o fraudador tentaria burlar
+Explica vulnerabilidades do documento
+Sugere melhorias de segurança
+👉 Anti-fraude educativo, quase ninguém faz.
+7️⃣ Detecção de IA usada para fraude 🤖
+Analisa se:
+Texto foi gerado por IA
+Assinatura parece sintética
+Documento segue padrão de geradores automáticos
+💥 Tema atualíssimo.
+🧱 ARQUITETURA COM AZURE
+🔹 Entrada:
+PDF, imagem, contrato, RG, comprovante
+🔹 Azure Services:
+Azure Document Intelligence
+Azure Computer Vision
+Azure OpenAI
+Azure Text Analytics
+Azure Machine Learning
+🔹 Saída:
+Score de risco
+Relatório explicável
+Alertas visuais
+Recomendações
+🖥️ INTERFACE DIFERENTONA
+Tela mostra:
+Documento com marcações vermelhas
+Timeline de suspeitas
+Gráfico de risco
+Explicação simples + técnica
+🧪 EXEMPLO DE USO
+Usuário sobe um contrato
+✔ OCR identifica texto
+✔ Vision analisa imagem
+✔ LLM avalia linguagem
+✔ ML compara padrões
+✔ Sistema gera relatório anti-fraude
+📌 COMO VOCÊ VENDE ESSE PROJETO
+Resposta perfeita pra entrevista:
+“Meu sistema não só valida documentos, ele entende o comportamento do fraudador, explica riscos e ajuda empresas a se protegerem de fraudes inteligentes.”
+🔥 Isso é discurso de big tech.FraudScope Azureprojeto detecta fraude inteligente, não só erro visual.
